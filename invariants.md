@@ -1,0 +1,2 @@
+- If `mint()` and `burn()` are not called, the liquidity of the pool can only increase
+- The increase in liquidity is purely due to fees (or donations). By measuring the increase in liquidity since the last `mint()` or `burn()` transaction, the pool knows how much fees were collected.
